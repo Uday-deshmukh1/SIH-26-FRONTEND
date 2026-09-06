@@ -1,0 +1,103 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    background-color: #F5EEDD;
+    @apply text-foreground;
+    font-family: 'Inter', system-ui, sans-serif;
+  }
+
+  ::-webkit-scrollbar {
+    width: 6px;
+  }
+
+  ::-webkit-scrollbar-track {
+    background: #ebe4d4;
+  }
+
+  ::-webkit-scrollbar-thumb {
+    background: #ccc4b0;
+    border-radius: 3px;
+  }
+
+  ::-webkit-scrollbar-thumb:hover {
+    background: #b8b0a0;
+  }
+}
+
+@layer components {
+  .glass-panel {
+    background: #ffffff;
+    border: 1px solid #ddd6c6;
+    border-radius: 0.5rem;
+  }
+
+  .glow-blue {
+    box-shadow: 0 0 15px rgba(59, 130, 246, 0.15);
+  }
+
+  .glow-red {
+    box-shadow: 0 0 15px rgba(239, 68, 68, 0.15);
+  }
+
+  .glow-amber {
+    box-shadow: 0 0 15px rgba(245, 158, 11, 0.15);
+  }
+
+  .risk-badge {
+    @apply px-2 py-0.5 rounded-full text-xs font-semibold uppercase tracking-wider;
+  }
+
+  .risk-low {
+    @apply bg-green-50 text-green-700 border border-green-200;
+  }
+
+  .risk-moderate {
+    @apply bg-yellow-50 text-yellow-700 border border-yellow-200;
+  }
+
+  .risk-high {
+    @apply bg-orange-50 text-orange-700 border border-orange-200;
+  }
+
+  .risk-critical {
+    @apply bg-red-50 text-red-700 border border-red-200;
+  }
+
+  .terrain-grid {
+    background-image:
+      linear-gradient(rgba(59, 130, 246, 0.05) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(59, 130, 246, 0.05) 1px, transparent 1px);
+    background-size: 20px 20px;
+  }
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+}
+
+::selection {
+  background: rgba(59, 130, 246, 0.2);
+}
+
+/* Cesium container fix */
+.cesium-viewer {
+  position: absolute !important;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+}
+
+.cesium-widget canvas {
+  width: 100% !important;
+  height: 100% !important;
+}
