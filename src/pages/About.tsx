@@ -31,7 +31,7 @@ const sections = [
 export default function About() {
   return (
     <div className="min-h-screen" style={{ backgroundColor: '#F5EEDD' }}>
-      {/* Header */}
+      {            }
       <header style={{ backgroundColor: '#F5EEDD', borderBottom: '1px solid #ddd6c6' }}>
         <div className="max-w-4xl mx-auto px-6 h-16 flex items-center justify-between">
           <div className="flex items-center gap-3">
@@ -51,14 +51,14 @@ export default function About() {
         </div>
       </header>
 
-      {/* Content */}
+      {             }
       <main className="max-w-4xl mx-auto px-6 py-12">
         <h1 className="text-3xl font-bold text-black mb-2">Methodology & Algorithms</h1>
         <p className="text-base mb-10" style={{ color: '#666' }}>
           Technical approach behind the GeoFlow-Rescue simulation engine.
         </p>
 
-        {/* Algorithm Cards */}
+        {                     }
         <div className="space-y-5">
           {sections.map((section) => (
             <div
@@ -82,7 +82,7 @@ export default function About() {
           ))}
         </div>
 
-        {/* Limitations */}
+        {                 }
         <div
           className="mt-12 p-6 rounded-xl"
           style={{ backgroundColor: '#fef3c7', border: '1px solid #fde68a' }}
@@ -107,7 +107,7 @@ export default function About() {
           </ul>
         </div>
 
-        {/* CTA */}
+        {         }
         <div className="mt-10 text-center">
           <Link
             to="/dashboard"

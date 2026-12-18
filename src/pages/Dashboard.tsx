@@ -21,7 +21,7 @@ export default function Dashboard() {
     <div className="flex flex-col h-screen overflow-hidden" style={{ backgroundColor: '#F5EEDD' }}>
       <SimulationProgress />
 
-      {/* Header */}
+      {            }
       <header
         className="h-14 flex items-center justify-between px-5 shrink-0"
         style={{ backgroundColor: '#F5EEDD', borderBottom: '1px solid #ddd6c6' }}
@@ -58,9 +58,9 @@ export default function Dashboard() {
         </div>
       </header>
 
-      {/* Main Content */}
+      {                  }
       <div className="flex flex-1 overflow-hidden">
-        {/* Left Panel */}
+        {                }
         <aside
           className="w-80 overflow-y-auto shrink-0"
           style={{ backgroundColor: '#ffffff', borderRight: '1px solid #ddd6c6' }}
@@ -71,7 +71,7 @@ export default function Dashboard() {
           </div>
         </aside>
 
-        {/* Center Map */}
+        {                }
         <main className="flex-1 relative overflow-hidden" style={{ backgroundColor: '#d6d0c0' }}>
           <CesiumViewer />
           <LayerControl />
@@ -88,7 +88,7 @@ export default function Dashboard() {
           )}
         </main>
 
-        {/* Right Panel */}
+        {                 }
         <aside
           className="w-80 overflow-y-auto shrink-0"
           style={{ backgroundColor: '#ffffff', borderLeft: '1px solid #ddd6c6' }}
