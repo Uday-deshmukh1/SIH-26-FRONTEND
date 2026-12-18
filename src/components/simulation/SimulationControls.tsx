@@ -27,7 +27,7 @@ export default function SimulationControls() {
       </div>
 
       <div className="space-y-5">
-        {/* Region */}
+        {            }
         <div className="space-y-2">
           <div className="flex items-center gap-2">
             <MapPin className="w-3.5 h-3.5" style={{ color: '#2563eb' }} />
@@ -53,7 +53,7 @@ export default function SimulationControls() {
           )}
         </div>
 
-        {/* Rainfall */}
+        {              }
         <div className="space-y-3">
           <div className="flex items-center gap-2">
             <CloudRain className="w-3.5 h-3.5" style={{ color: '#0891b2' }} />
@@ -102,7 +102,7 @@ export default function SimulationControls() {
           </div>
         </div>
 
-        {/* Status */}
+        {            }
         {isRunning && (
           <div className="p-3 rounded-lg" style={{ backgroundColor: '#f0f9ff', border: '1px solid #e0f2fe' }}>
             <div className="flex items-center gap-2 mb-2">
@@ -119,7 +119,7 @@ export default function SimulationControls() {
           </div>
         )}
 
-        {/* Buttons */}
+        {             }
         <div className="space-y-2">
           <Button
             onClick={runSimulation}

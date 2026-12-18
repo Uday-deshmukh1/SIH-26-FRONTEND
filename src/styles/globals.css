@@ -87,8 +87,6 @@
 ::selection {
   background: rgba(59, 130, 246, 0.2);
 }
-
-/* Cesium container fix */
 .cesium-viewer {
   position: absolute !important;
   top: 0;

@@ -42,7 +42,7 @@ export default function Timeline() {
       style={{ backgroundColor: '#ffffff', border: '1px solid #ddd6c6', borderRadius: '0.75rem' }}
     >
       <div className="flex items-center gap-4">
-        {/* Controls */}
+        {              }
         <div className="flex items-center gap-1">
           <button
             onClick={() => setTimelinePosition(0)}
@@ -69,7 +69,7 @@ export default function Timeline() {
           </button>
         </div>
 
-        {/* Slider */}
+        {            }
         <div className="flex-1">
           <div className="flex items-center justify-between mb-1">
             <span className="text-xs" style={{ color: '#999' }}>0h</span>
@@ -89,7 +89,7 @@ export default function Timeline() {
           />
         </div>
 
-        {/* Hour Markers */}
+        {                  }
         <div className="flex gap-1">
           {Array.from({ length: duration + 1 }, (_, i) => (
             <button
