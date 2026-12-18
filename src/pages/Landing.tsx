@@ -32,7 +32,7 @@ const features = [
 export default function Landing() {
   return (
     <div className="min-h-screen" style={{ backgroundColor: '#F5EEDD' }}>
-      {/* Header */}
+      {            }
       <header style={{ backgroundColor: '#F5EEDD', borderBottom: '1px solid #ddd6c6' }}>
         <div className="max-w-5xl mx-auto px-6 h-16 flex items-center justify-between">
           <div className="flex items-center gap-3">
@@ -60,7 +60,7 @@ export default function Landing() {
         </div>
       </header>
 
-      {/* Hero */}
+      {          }
       <section style={{ backgroundColor: '#ebe4d4' }}>
         <div className="max-w-5xl mx-auto px-6 py-24 md:py-32">
           <motion.div
@@ -69,7 +69,7 @@ export default function Landing() {
             transition={{ duration: 0.6 }}
             className="text-center max-w-3xl mx-auto"
           >
-            {/* Badge */}
+            {           }
             <div
               className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full text-xs font-semibold mb-8"
               style={{ backgroundColor: '#dbeafe', color: '#1d4ed8', border: '1px solid #bfdbfe' }}
@@ -78,21 +78,21 @@ export default function Landing() {
               Smart India Hackathon 2026
             </div>
 
-            {/* Title */}
+            {           }
             <h1 className="text-4xl md:text-5xl lg:text-6xl font-extrabold mb-6 leading-tight text-black">
               Real-Time 3D{' '}
               <span style={{ color: '#2563eb' }}>Flood & Landslide</span>
               {' '}Predictive Platform
             </h1>
 
-            {/* Subtitle */}
+            {              }
             <p className="text-lg md:text-xl mb-10 leading-relaxed max-w-2xl mx-auto" style={{ color: '#555' }}>
               Interactive web-based 3D digital twin platform for disaster response teams.
               Simulates surface runoff, water pooling, and landslide risk zones
               for hilly/mountainous terrains during extreme monsoon events.
             </p>
 
-            {/* CTA Buttons */}
+            {                 }
             <div className="flex items-center justify-center gap-4">
               <Link
                 to="/dashboard"
@@ -114,7 +114,7 @@ export default function Landing() {
         </div>
       </section>
 
-      {/* Features */}
+      {              }
       <section style={{ backgroundColor: '#F5EEDD' }}>
         <div className="max-w-5xl mx-auto px-6 py-20">
           <div className="text-center mb-14">
@@ -150,7 +150,7 @@ export default function Landing() {
         </div>
       </section>
 
-      {/* Tech Stack */}
+      {                }
       <section style={{ backgroundColor: '#ebe4d4' }}>
         <div className="max-w-5xl mx-auto px-6 py-16">
           <h2 className="text-2xl font-bold text-center mb-10 text-black">Built With</h2>
@@ -178,7 +178,7 @@ export default function Landing() {
         </div>
       </section>
 
-      {/* Footer */}
+      {            }
       <footer style={{ backgroundColor: '#F5EEDD', borderTop: '1px solid #ddd6c6' }}>
         <div className="max-w-5xl mx-auto px-6 py-6 flex items-center justify-between">
           <div className="flex items-center gap-2">
